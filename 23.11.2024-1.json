@@ -1,0 +1,25 @@
+{
+    "name": "James Owens",
+    "age": 6,
+    "address": {
+        "street": "York Mall",
+        "city": "New Kristinamouth",
+        "state": "Washington",
+        "zip": "31150"
+    },
+    "contact": {
+        "phone": "400-335-1712",
+        "servicePhone": "800952809"
+    },
+    "birthday": "2019-02-05",
+    "ip": "104.113.149.129",
+    "foo": "bar",
+    "profile": {
+        "about": "Probably tell modern ability water. Laugh already today tough small. Catch place opportunity myself hour age.",
+        "bio": "Dark material question building. Camera central strategy also fast develop. House throw source including share mouth state."
+    },
+    "currency": [
+        "LKR",
+        "Sri Lankan rupee"
+    ]
+}
