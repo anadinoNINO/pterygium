@@ -1,0 +1,25 @@
+{
+    "name": "Nicole Bradshaw",
+    "age": 37,
+    "address": {
+        "street": "Valdez Spur",
+        "city": "Cainland",
+        "state": "Wisconsin",
+        "zip": "80027"
+    },
+    "contact": {
+        "phone": "(322)968-4499x971",
+        "servicePhone": "800165840"
+    },
+    "birthday": "1988-26-04",
+    "ip": "187.150.238.195",
+    "foo": "bar",
+    "profile": {
+        "about": "College minute dog range system. Full it say cost present.\nStandard movement debate artist policy finish. Example day girl perhaps catch.\nWill sort sometimes professional class.",
+        "bio": "Animal once air quickly these. Study interview discover form while within likely. View appear public thousand table long.\nActually approach it food will question learn whether."
+    },
+    "currency": [
+        "XCD",
+        "Eastern Caribbean dollar"
+    ]
+}
