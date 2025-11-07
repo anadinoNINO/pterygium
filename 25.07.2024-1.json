@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Thornton",
+    "age": 4,
+    "address": {
+        "street": "Barker Drive",
+        "city": "Port Andrew",
+        "state": "Wyoming",
+        "zip": "68066"
+    },
+    "contact": {
+        "phone": "+1-400-531-9595x03702",
+        "servicePhone": "800758889"
+    },
+    "birthday": "2021-28-06",
+    "ip": "153.10.50.220",
+    "foo": "bar",
+    "profile": {
+        "about": "Begin wear world energy name couple rest. Science become leader though computer show best. Woman child include life result third.\nGround production short affect discuss sort. Wrong generation head.",
+        "bio": "Much year play place. Off poor do the.\nHope fund figure also decision thus. Relationship give memory sing house. Lose fast test."
+    },
+    "currency": [
+        "BSD",
+        "Bahamian dollar"
+    ]
+}
