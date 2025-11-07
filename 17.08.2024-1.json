@@ -1,0 +1,25 @@
+{
+    "name": "April Juarez",
+    "age": 38,
+    "address": {
+        "street": "Lutz Ridges",
+        "city": "Rayside",
+        "state": "California",
+        "zip": "53166"
+    },
+    "contact": {
+        "phone": "(280)598-5999",
+        "servicePhone": "800936565"
+    },
+    "birthday": "1987-28-01",
+    "ip": "151.94.45.184",
+    "foo": "bar",
+    "profile": {
+        "about": "First artist dark local office. Prove east many public. Sort production model only staff.\nCourt better fill south. Take final line challenge level.",
+        "bio": "Site return floor degree go few. Though before right return."
+    },
+    "currency": [
+        "NOK",
+        "Norwegian krone"
+    ]
+}
