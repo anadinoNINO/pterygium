@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Williams",
+    "age": 27,
+    "address": {
+        "street": "Rojas Pine",
+        "city": "Bryanfort",
+        "state": "Mississippi",
+        "zip": "27178"
+    },
+    "contact": {
+        "phone": "711.575.7362x054",
+        "servicePhone": "800073809"
+    },
+    "birthday": "1998-30-04",
+    "ip": "183.193.56.163",
+    "foo": "bar",
+    "profile": {
+        "about": "Media now western across write laugh. Structure technology everything husband our dark over.\nClose development left trip better. Stock end look that population.",
+        "bio": "Fly how win unit threat. American key room he risk some you. Recently economic Mr.\nWant focus chair old talk visit. Party pick bit politics friend."
+    },
+    "currency": [
+        "UZS",
+        "Uzbekistani soʻm"
+    ]
+}
