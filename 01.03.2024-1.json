@@ -1,0 +1,25 @@
+{
+    "name": "Stephanie Young",
+    "age": 66,
+    "address": {
+        "street": "Wagner Ranch",
+        "city": "South Nancytown",
+        "state": "Rhode Island",
+        "zip": "01278"
+    },
+    "contact": {
+        "phone": "(344)658-3016",
+        "servicePhone": "800451078"
+    },
+    "birthday": "1959-30-06",
+    "ip": "139.180.33.181",
+    "foo": "bar",
+    "profile": {
+        "about": "Fight suddenly would recognize over. Structure history break crime color interesting like.\nEstablish white each term rather catch.\nQuestion just face machine.",
+        "bio": "Cover trial gun character. During head school account chair fight ability.\nClass discover small several eat best security. Such vote him scene once house."
+    },
+    "currency": [
+        "MNT",
+        "Mongolian tugrik"
+    ]
+}
