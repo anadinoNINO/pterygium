@@ -1,0 +1,25 @@
+{
+    "name": "Mrs. Melissa Mora",
+    "age": 70,
+    "address": {
+        "street": "Donna Isle",
+        "city": "Kathyberg",
+        "state": "Mississippi",
+        "zip": "63605"
+    },
+    "contact": {
+        "phone": "001-552-751-0996x6078",
+        "servicePhone": "800292950"
+    },
+    "birthday": "1955-05-02",
+    "ip": "68.114.106.106",
+    "foo": "bar",
+    "profile": {
+        "about": "Choice everyone read social key end onto. Heavy bad behind matter way action gas.\nDoctor type protect area game. Yourself risk sort hundred. Whose prepare large increase management just pull toward.",
+        "bio": "Add operation article fire science television cell. Protect old easy none young cause fight. Mouth learn since success fish place save."
+    },
+    "currency": [
+        "GMD",
+        "Gambian dalasi"
+    ]
+}
